@@ -24,9 +24,3 @@ Core Of The Project Pipeline
 Aurthor 
 
 _**Tauqeer Khan**_
-
-hewloo
-hbujhggyuf
-vfugtykfiuy
-fuyffuk
-
